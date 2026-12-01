@@ -741,3 +741,63 @@ padding-bottom: 15px;
         margin: 0;
     }
 }
+.tabla-calendario tr.proximo td {
+    color: #ff0000 !important;
+    font-weight: bold;
+}
+/* ESTILO DE LAS CRÓNICAS */
+.noticia {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+
+.noticia h2 {
+    color: #061b3a;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+    line-height: 1.4;
+}
+
+.noticia p {
+    color: #333;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+@media (max-width: 768px) {
+    .noticia {
+        margin: 20px 12px;
+        padding: 20px;
+    }
+
+    .noticia h2 {
+        font-size: 22px;
+    }
+
+    .noticia p {
+        font-size: 16px;
+    }
+}
+/* IMAGEN DE LA CRÓNICA */
+.imagen-cronica {
+    display: block;
+    width: 100%;
+    max-width: 750px;
+    height: auto;
+    margin: 0 auto 30px;
+    border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+    .imagen-cronica {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+}
